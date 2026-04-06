@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><clients>
+    <client nif="1111111X">
+        <name>Marc</name>
+        <birth>1998-02-25</birth>
+        <status>false</status>
+    </client>
+</clients>

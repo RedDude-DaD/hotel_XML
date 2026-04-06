@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><users>
+    <user>
+        <name>madalin</name>
+        <pass>12345</pass>
+        <role>admin</role>
+    </user>
+    <user>
+        <name>xevi</name>
+        <pass>12345</pass>
+        <role>recepcio</role>
+    </user>
+    <user>
+        <name>marc</name>
+        <pass>12345</pass>
+        <role>client</role>
+    </user>
+</users>

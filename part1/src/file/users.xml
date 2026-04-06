@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<users type="app">
+    <user nif="1234567X">
+        <name>Madalin</name>
+        <age>19</age>
+        <role>master</role>
+    </user>
+    <user nif="1234567A">
+        <name>Xevi</name>
+        <age>20</age>
+        <role>client</role>
+    </user>
+    <user nif="1234567B">
+        <name>Marc</name>
+        <age>26</age>
+        <role>client</role>
+    </user>
+    <user nif="1111111X">
+        <name>Josep</name>
+        <age>41</age>
+        <role>admin</role>
+    </user>
+</users>

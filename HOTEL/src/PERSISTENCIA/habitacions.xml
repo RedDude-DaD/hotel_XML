@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><habitacions>
+    <habitacio>
+        <planta>1</planta>
+        <num>1</num>
+        <preu>40.0</preu>
+        <status>false</status>
+    </habitacio>
+    <habitacio>
+        <planta>1</planta>
+        <num>2</num>
+        <preu>30.0</preu>
+        <status>false</status>
+    </habitacio>
+</habitacions>

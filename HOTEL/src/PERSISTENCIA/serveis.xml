@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><serveis>
+    <servei>
+        <nom>Bugaderia</nom>
+        <preu>10.0</preu>
+    </servei>
+    <servei>
+        <nom>Esmorzar</nom>
+        <preu>11.5</preu>
+    </servei>
+    <servei>
+        <nom>Dinar</nom>
+        <preu>20.9</preu>
+    </servei>
+    <servei>
+        <nom>Sopar</nom>
+        <preu>18.0</preu>
+    </servei>
+</serveis>

@@ -1,0 +1,17 @@
+<?xml version = "1.0"?>
+<college>
+    <department deptcode = "DEP_CS23">
+        <name>Computer Science</name>
+        <staffCount>20</staffCount>
+    </department>
+   
+    <department deptcode = "DEP_EC34">
+        <name>Electrical and Electronics</name>
+        <staffCount>23</staffCount>
+    </department>
+   
+    <department deptcode = "DEP_MC89">
+        <name>Mechanical</name>
+        <staffCount>15</staffCount>
+    </department>
+</college>

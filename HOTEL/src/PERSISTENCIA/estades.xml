@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><estades>
+    <estada id="0">
+        <client>1111111X</client>
+        <roomF>1</roomF>
+        <roomNum>1</roomNum>
+        <serveis>
+            <servei>Bugaderia</servei>
+            <servei>Esmorzar</servei>
+            <servei>Dinar</servei>
+            <servei>Sopar</servei>
+        </serveis>
+        <Entrada>
+            <data>2026-02-04</data>
+            <temps>10:10</temps>  
+        </Entrada>
+        <Sortida>
+            <data>2026-02-06</data>
+            <temps>10:10</temps>
+        </Sortida>
+        <import>129.5</import>
+        <final>150.22</final>
+        <serveisU>
+            <servei>Bugaderia</servei>
+            <servei>Bugaderia</servei>
+            <servei>Esmorzar</servei>
+            <servei>Sopar</servei>
+        </serveisU>
+        <estat>1</estat>
+        <pais>Espanya</pais>
+    </estada>
+    <estada id="1">
+        <client>1111111X</client>
+        <roomF>1</roomF>
+        <roomNum>1</roomNum>
+        <serveis>
+            <servei>Bugaderia</servei>
+            <servei>Esmorzar</servei>
+            <servei>Dinar</servei>
+        </serveis>
+        <Entrada>
+            <data>2026-10-10</data>
+            <temps>10:10</temps>
+        </Entrada>
+        <Sortida>
+            <data>2026-10-11</data>
+            <temps>10:10</temps>
+        </Sortida>
+        <import>50.0</import>
+        <final>57.2</final>
+        <serveisU>
+            <service>Bugaderia</service>
+            <service>Esmorzar</service>
+        </serveisU>
+        <estat>1</estat>
+        <pais>espanya</pais>
+    </estada>
+</estades>

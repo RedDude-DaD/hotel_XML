@@ -1,0 +1,13 @@
+<?xml version = "1.0"?>
+<cars>
+      <carname company="Ferrari" >Ferrari 101</carname>
+      <carname company="Lamborghini">Lamborghini 001</carname>
+      <carname company="Lamborghini">Lamborghini 002</carname>
+      <carname company="Lamborghini">Lamborghini 003</carname>
+      <carname company="Bentley">Bentley 1</carname>
+      <carname company="Bentley">Bentley 2</carname>
+      <carname company="Bentley">Bentley 3</carname>
+      <test>
+          <hello>Hi</hello>
+      </test>
+</cars>   
